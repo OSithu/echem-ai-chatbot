@@ -1,0 +1,25 @@
+# Ignore node_modules folder
+node_modules/
+
+# Ignore environment files
+.env
+.env.example
+
+# Ignore compiled files
+/public/hot
+/public/storage
+/storage/*.key
+
+# Ignore IDE files
+.idea/
+.vscode/
+
+# Ignore logs
+/storage/logs/*
+
+# Ignore vendor folder
+/vendor/
+
+# Ignore other files
+.DS_Store
+Thumbs.db
